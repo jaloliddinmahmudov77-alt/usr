@@ -1,0 +1,9 @@
+{
+  "name": "usr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UZBEK STREET RACING: sayt, profillar, premium do'kon va admin panel",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=22.13" }
+}

@@ -1,0 +1,16 @@
+{
+  "note": "Narxlarni shu yerda o'zgartiring va serverni qayta yoqing. price: so'm (haqiqiy pul), gems: olmos.",
+  "money": [
+    { "id": "gems100", "title": "100 olmos", "gems": 100, "price": 12000 },
+    { "id": "gems550", "title": "550 olmos", "gems": 550, "price": 59000, "tag": "+10%" },
+    { "id": "gems1200", "title": "1200 olmos", "gems": 1200, "price": 119000, "tag": "+20%" }
+  ],
+  "gems": [
+    { "id": "vip30", "title": "VIP, 30 kun", "about": "Har 15 daqiqada 20 million so'm (oddiy o'yinchiga 10 million), ismingiz yonida oltin VIP belgisi", "gems": 300, "kind": "vip", "value": 30 },
+    { "id": "som50", "title": "50 million so'm", "about": "O'yin ichidagi pul, hisobingizga darrov tushadi", "gems": 90, "kind": "money", "value": 50000000 },
+    { "id": "som150", "title": "150 million so'm", "about": "O'yin ichidagi pul, hisobingizga darrov tushadi", "gems": 240, "kind": "money", "value": 150000000 },
+    { "id": "car-lacetti", "title": "Lacetti (poyga)", "about": "172 ot kuchi, keng kuzov, orqa qanot", "gems": 220, "kind": "car", "value": "lacetti" },
+    { "id": "car-e34", "title": "BMW E34 Stance", "about": "Orqa yuritma, past osma, BBS disklar", "gems": 260, "kind": "car", "value": "e34" },
+    { "id": "car-seal", "title": "BYD Seal", "about": "313 ot kuchi, elektr", "gems": 900, "kind": "car", "value": "seal" }
+  ]
+}
